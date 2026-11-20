@@ -71,4 +71,15 @@ classes: wide teachers-page
   </div>
 </div>
 
+<div class="teacher-bio">
+  <div class="teacher-bio__photo">
+    <img src="{{ '/images/photo_michael.png' | relative_url }}" alt="Michael Zuckerman">
+  </div>
+  <div class="teacher-bio__body">
+    <h2>Michael Zuckerman</h2>
+    <p class="teacher-bio__affil">Majestic Labs · Speaker — Backends</p>
+    <p>Michael Zuckerman is Head of Compilation and Tools at Majestic Labs, where he leads the development of the company’s compilation stack and simulation platform. The stack runs from vLLM in the serving layer all the way down to Majestic’s hardware. It brings together PyTorch integration, graph-level MLIR lowering, LLVM-based RISC-V/RVV code generation, and Triton kernels, so large models can run efficiently on it. He is also actively involved in hardware/software co-design. Earlier in his career, he led MLIR-based compiler development for VLIW deep learning accelerators, built Clang-based static analysis tools, and worked on AVX2/AVX-512 vectorization and x86 code generation in LLVM. His research interests include tensor layout optimization, efficient deep learning code generation, and compiler support for emerging AI architectures. He holds an M.Sc. in Electrical Engineering from Tel Aviv University and is an inventor on a U.S. patent application on static code analysis.</p>
+  </div>
+</div>
+
 See [Topics]({{ '/expert-topics/' | relative_url }}) for topic descriptions and [Organization]({{ '/organization/' | relative_url }}) for the organizing and steering committees.
