@@ -82,4 +82,15 @@ classes: wide teachers-page
   </div>
 </div>
 
+<div class="teacher-bio">
+  <div class="teacher-bio__photo">
+    <img src="{{ '/images/photo_sasha.jpg' | relative_url }}" alt="Sasha Lopoukhine">
+  </div>
+  <div class="teacher-bio__body">
+    <h2>Sasha Lopoukhine</h2>
+    <p class="teacher-bio__affil">University of Cambridge · Speaker — Backends</p>
+    <p>Sasha Lopoukhine is a fourth-year PhD student at the University of Cambridge, supervised by Tobias Grosser. His research is on using MLIR abstractions to implement compiler backends, and on leveraging these backends to generate peak-performance linear algebra micro-kernels. His recent work includes a generator targeting ETH's RISC-V-based Snitch core and a generator targeting AVX-512, both matching or outperforming the state of the art. He is also the lead developer of xDSL, a reimplementation of MLIR in Python.</p>
+  </div>
+</div>
+
 See [Topics]({{ '/expert-topics/' | relative_url }}) for topic descriptions and [Organization]({{ '/organization/' | relative_url }}) for the organizing and steering committees.
