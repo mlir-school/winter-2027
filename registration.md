@@ -5,38 +5,51 @@ permalink: /registration/
 classes: wide
 ---
 
-**Pre-registration is open.** Fill in the form below — this is **only a pre-registration / application**, not a confirmed booking or payment.
+**Pre-registration is closed** (it closed on 22 November 2026). Accepted applicants are contacted **by e-mail**, in waves (see below). If you applied and have not heard from us yet, you are still in the selection or on the waiting list: no action is needed.
 {: .notice--info}
 
-**[Pre-registration form](https://forms.gle/wXXGVNWt5dMJRn5MA)**
+Places are **limited** (about 50 participants). The school package is **full board** at Big Sky from **Monday 4 January 2027 noon (included)** to **Friday 8 January 2027 noon (excluded)**: lodging, meals, and study days (see the [Program]({{ '/program/' | relative_url }})).
 
-**Pre-registration is open** and **closes on 22 November 2026.** We aim to notify applicants **before the end of November**. Accepted applicants must **confirm and pay by 15 December 2026**. See [Important dates]({{ '/' | relative_url }}#important-dates) on the home page.
+## Timeline
+
+| When | What |
+| ---- | ---- |
+| **22 November 2026** | Pre-registration closed |
+| **Wave 1: 29–30 November 2026** | First invitations sent by e-mail. **Register and pay by 7 December 2026.** |
+| **Wave 2: from 8 December 2026** | Places that were declined or not paid by 7 December are offered to the next applicants (waiting list). **Register and pay within one week, by 15 December 2026 at the latest.** |
+| **20 December 2026** | End of registration: last places allocated, list of participants final |
+| **4–8 January 2027** | School (Monday 4 noon → Friday 8 noon) |
+
+We are sorry for the very short deadlines.
 {: .notice--warning}
 
-Places are **limited** (around 50 participants). The school package is **full board** at Big Sky from **Monday 4 January 2027 noon (included)** to **Friday 8 January 2027 noon (excluded)** — lodging, meals, and study days (see the [Program]({{ '/program/' | relative_url }})).
+## How to register once accepted
 
-## Two-step process
+The acceptance e-mail contains a **personal registration page** (an HTML file, prefilled with your application). It opens **two forms, both required**:
 
-Registration proceeds in two stages:
+1. **The official registration and payment**, on the official registration site. This books your room: **without it, you have no place**. Your personal page can fill this form for you. Payment is **by credit card only**; Inria employees are charged internally (no online payment).
+2. **Our short form** with a few additional answers (badge name, Aiguille du Midi outing, T-shirt size, extra nights, poster).
 
-1. **Pre-registration (application)** — fill in the [online form](https://forms.gle/wXXGVNWt5dMJRn5MA) by **22 November 2026** (background, motivation, room preference, Aiguille du Midi option, and whether you request a subsidised twin room as a student).
-2. **Decision & payment** — we aim to send an answer **before the end of November**. If accepted, you will then be invited to **confirm your place and pay by 15 December 2026**.
-
-Because capacity is limited, applying early is recommended.
+**Cannot come after all?** Please tell us **as soon as possible** with the "I will not attend" link in your e-mail, so that we can offer your place to someone on the waiting list. If you have already paid, the cancellation conditions of the official registration site apply.
 
 ## Fees
 
-Fees cover the **full-board** school package for the stay above. The optional **Aiguille du Midi** outing is **included** (no extra charge) if you select it at registration.
+Fees cover the **full-board** school package for the stay above. The optional **Aiguille du Midi** outing is **included** (no extra charge).
 
-**Twin-room rate (€300):** available **for students only**. A limited number of subsidised twin rooms are available to students who request it in the form (subject to eligibility and availability). Please indicate your student status when you apply.
+| Room type | Fee (VAT included) |
+| --------- | --: |
+| **Single room** (full board) | **€1,250** |
+| **Bed in a twin room**, **students only** (full board) | **€300** |
+
+**Twin-room rate (€300):** for **students only**, in the limited number of subsidised twin rooms, allocated to students who requested one in their application.
 {: .notice--warning}
 
-| Room type | Fee |
-| --------- | --: |
-| **Single** (full board, Aiguille included if selected) | **€1,220** |
-| **Twin** per person, **students only** (full board, Aiguille included if selected) | **€300** |
+## Extra nights
 
-Extra nights (e.g. Sunday before the school) are arranged and paid **directly with the hotel**, outside the school package.
+Extra nights are **not part of the school package**: they are paid **directly to the hotel**.
+
+- **Sunday 3 January** (arriving the day before): tick the option on the official registration form; the hotel is informed and you pay this night on site (around €188, to be confirmed).
+- **Other nights** (e.g. 2 January, or 8 and 9 January): tell us in step 2 of your registration page; we will send you a link to book and pay them directly with the hotel.
 
 ## Aiguille du Midi (optional social)
 

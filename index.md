@@ -24,7 +24,7 @@ feature_row_overview:
 <div class="home-with-dates" id="important-dates">
 <div class="home-with-dates__main" markdown="1">
 
-**Pre-registration is open** — see [Registration]({{ '/registration/' | relative_url }}) (application form only; not a confirmed booking). Pre-registration closes **22 November 2026**.
+**Pre-registration is closed.** Accepted applicants are contacted by e-mail in two waves (29–30 November, then from 8 December); see [Registration]({{ '/registration/' | relative_url }}) for the process, fees and extra nights.
 {: .notice--info}
 
 MLIR continues to reshape compiler technology across AI, EDA, HPC, quantum computing, and beyond. After beginner-oriented editions (Paris, A Coruña) and an expert-oriented (Un)School in Cambridge, the **European Winter School on MLIR 2027** returns to a small, intensive format in the Alps.
